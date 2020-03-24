@@ -1,1 +1,1 @@
-This is Krishna Bhatt Repo.
+All right reserved to Krishna Bhatt.
